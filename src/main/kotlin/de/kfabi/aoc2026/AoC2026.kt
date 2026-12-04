@@ -4,7 +4,7 @@ import java.io.File
 import kotlin.time.measureTimedValue
 
 fun main() {
-    AoC2026.runPuzzle(Day1)
+    AoC2026.runPuzzle(Day2)
 }
 
 object AoC2026 {
